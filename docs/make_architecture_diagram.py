@@ -14,6 +14,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
+import utils.transport
+import utils.session
 OUT = Path(__file__).resolve().parent / "architecture.png"
 
 COLOURS = {
